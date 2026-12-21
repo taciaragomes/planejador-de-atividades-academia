@@ -191,8 +191,3 @@ const concluirAtividade = (event) => {
 
   atualizarListaDeAtividades()
 }
-
-  atividades = atividades.filter((item) => item !== atividade)
-
-  atualizarListaDeAtividades()
-}
