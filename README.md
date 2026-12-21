@@ -1,26 +1,26 @@
-# ✈️ Planejador de Viagens
+# 🏋️ Planejador de Atividades - Academia
 
-Um planejador simples e intuitivo para organizar atividades, compromissos e horários durante uma viagem.
+Uma aplicação web desenvolvida para organizar e gerenciar atividades e horários de treino de forma simples e prática.
 
 ## 🌐 Acesse o projeto
 
-[**Visualizar Planejador de Viagens**](https://taciaragomes.github.io/Planejador-para-viagens--html-css-js/)
+[**Visualizar Planejador de Atividades**](https://taciaragomes.github.io/Planejador-para-viagens--html-css-js/)
 
 ## 📋 Sobre o projeto
 
-O Planejador de Viagens foi desenvolvido para facilitar a organização de atividades e compromissos, permitindo cadastrar tarefas com datas e horários específicos.
+O Planejador de Atividades foi desenvolvido para facilitar a organização da rotina de treinos, permitindo cadastrar atividades com datas e horários específicos.
 
-O projeto oferece uma interface prática para visualizar e gerenciar as atividades planejadas.
+A aplicação oferece uma interface intuitiva para acompanhar os compromissos e manter a rotina de exercícios organizada.
 
 ## 🚀 Funcionalidades
 
-- Cadastro de atividades.
+- Cadastro de atividades e treinos.
 - Seleção de datas para os próximos 30 dias.
 - Seleção de horários disponíveis.
 - Prevenção de agendamentos no mesmo dia e horário.
 - Visualização das atividades cadastradas.
 - Remoção de atividades ao marcá-las como concluídas.
-- Armazenamento dos dados no navegador com LocalStorage.
+- Armazenamento dos dados no navegador utilizando LocalStorage.
 
 ## 🛠️ Tecnologias utilizadas
 
@@ -32,7 +32,7 @@ O projeto oferece uma interface prática para visualizar e gerenciar as atividad
 
 ## 📚 Aprendizados
 
-Durante o desenvolvimento deste projeto, pratiquei conceitos importantes de desenvolvimento Front-end:
+Durante o desenvolvimento deste projeto, pratiquei:
 
 - Manipulação do DOM.
 - Funções e Arrow Functions.
@@ -40,14 +40,8 @@ Durante o desenvolvimento deste projeto, pratiquei conceitos importantes de dese
 - Eventos JavaScript.
 - Formulários e FormData.
 - Manipulação de datas e horários.
-- Armazenamento de informações com LocalStorage.
-- Integração com biblioteca externa.
-
-## 💻 Executar o projeto
-
-1. Faça o download ou clone este repositório.
-2. Abra a pasta do projeto no VS Code.
-3. Abra o arquivo `index.html` no navegador.
+- Armazenamento de dados com LocalStorage.
+- Utilização de bibliotecas externas.
 
 ## 👩‍💻 Desenvolvido por
 
@@ -59,4 +53,4 @@ Desenvolvedora Front-end Júnior
 
 ---
 
-*Projeto desenvolvido como parte da minha jornada de aprendizado e evolução em desenvolvimento Web.*
+*Projeto desenvolvido como parte da minha jornada de aprendizado em Desenvolvimento Web.*
