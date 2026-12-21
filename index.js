@@ -21,19 +21,23 @@ const atividade = {
 }
 
 // lista, array, vetor []
-let atividades = [
-  atividade,
-  {
-    nome: 'Academia em grupo',
-    data: new Date("2024-07-09 12:00"),
-    finalizada: false
-  },
-  {
-    nome: 'Gamming session',
-    data: new Date("2024-07-09 16:00"),
-    finalizada: true
-  },
-]
+const atividadesSalvas = localStorage.getItem('planejadorAtividades')
+
+let atividades = atividadesSalvas
+  ? JSON.parse(atividadesSalvas)
+  : [
+      atividade,
+      {
+        nome: 'Academia em grupo',
+        data: new Date("2024-07-09 12:00"),
+        finalizada: false
+      },
+      {
+        nome: 'Gamming session',
+        data: new Date("2024-07-09 16:00"),
+        finalizada: true
+      },
+    ]
 
 // atividades = []
 
@@ -99,6 +103,8 @@ const atualizarListaDeAtividades = () => {
 
   for(let atividade of atividades) {
     section.innerHTML += criarItemDeAtividade(atividade)
+
+    localStorage.setItem('planejadorAtividades', JSON.stringify(atividades))
   }
 
 }
@@ -192,4 +198,6 @@ const concluirAtividade = (event) => {
   }
 
   atividade.finalizada = !atividade.finalizada
+  atualizarListaDeAtividades()
+  
 }
