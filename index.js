@@ -101,10 +101,11 @@ const atualizarListaDeAtividades = () => {
     return
   }
 
-  for(let atividade of atividades) {
-    section.innerHTML += criarItemDeAtividade(atividade)
+ for (let atividade of atividades) {
+  section.innerHTML += criarItemDeAtividade(atividade)
+}
 
-    localStorage.setItem('planejadorAtividades', JSON.stringify(atividades))
+localStorage.setItem('planejadorAtividades', JSON.stringify(atividades))
   }
 
 }
@@ -183,11 +184,17 @@ const concluirAtividade = (event) => {
   const dataDesteInput = input.value
 
   const atividade = atividades.find((atividade) => {
-  return dayjs(atividade.data).format('YYYY-MM-DD HH:mm') === dataDesteInput
+    return dayjs(atividade.data).format('YYYY-MM-DD HH:mm') === dataDesteInput
+  })
 
   if (!atividade) {
     return
   }
+
+  atividades = atividades.filter((item) => item !== atividade)
+
+  atualizarListaDeAtividades()
+}
 
   atividades = atividades.filter((item) => item !== atividade)
 
