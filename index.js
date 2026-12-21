@@ -46,7 +46,7 @@ const criarItemDeAtividade = (atividade) => {
   let input = `
   <input 
   onchange="concluirAtividade(event)"
-  value="${atividade.data}"
+  value="${dayjs(atividade.data).format('YYYY-MM-DD HH:mm')}"
   type="checkbox" 
   `
 
@@ -183,14 +183,13 @@ const concluirAtividade = (event) => {
   const dataDesteInput = input.value
 
   const atividade = atividades.find((atividade) => {
-    return atividade.data == dataDesteInput
-  })
+  return dayjs(atividade.data).format('YYYY-MM-DD HH:mm') === dataDesteInput
 
-  if(!atividade) {
+  if (!atividade) {
     return
   }
 
-  atividade.finalizada = !atividade.finalizada
+  atividades = atividades.filter((item) => item !== atividade)
+
   atualizarListaDeAtividades()
-  
 }
