@@ -139,34 +139,27 @@ const salvarAtividade = (event) => {
 }
 
 const criarDiasSelecao = () => {
-  const dias = [
-    '2024-02-28',
-    '2024-02-29',
-    '2024-03-01',
-    '2024-03-02',
-    '2024-03-03',
-  ]
-
   let diasSelecao = ''
 
-  for(let dia of dias) {
+  for (let i = 0; i < 30; i++) {
+    const dia = dayjs().add(i, 'day').format('YYYY-MM-DD')
     const formatar = formatador(dia)
+
     const diaFormatado = `
-    ${formatar.dia.numerico} de 
-    ${formatar.mes}
+      ${formatar.dia.numerico} de ${formatar.mes}
     `
+
     diasSelecao += `
-    <option value="${dia}">${diaFormatado}</option>
+      <option value="${dia}">${diaFormatado}</option>
     `
   }
 
   document
-  .querySelector('select[name="dia"]')
-  .innerHTML = diasSelecao
-
+    .querySelector('select[name="dia"]')
+    .innerHTML = diasSelecao
 }
-criarDiasSelecao()
 
+criarDiasSelecao()
 
 const criarHorasSelecao = () => {
   let horasDisponiveis = ''
