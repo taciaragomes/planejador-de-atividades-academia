@@ -95,22 +95,18 @@ const atualizarListaDeAtividades = () => {
   const section = document.querySelector('section')
   section.innerHTML = ''
 
-  // verificar se a minha lista está vazia
-  if(atividades.length == 0) {
+  if (atividades.length === 0) {
     section.innerHTML = `<p>Nenhuma atividade cadastrada.</p>`
-    return
+  } else {
+    for (let atividade of atividades) {
+      section.innerHTML += criarItemDeAtividade(atividade)
+    }
   }
 
- for (let atividade of atividades) {
-  section.innerHTML += criarItemDeAtividade(atividade)
+  localStorage.setItem('planejadorAtividades', JSON.stringify(atividades))
 }
 
-localStorage.setItem('planejadorAtividades', JSON.stringify(atividades))
-  }
-
-}
 atualizarListaDeAtividades()
-
 
 const salvarAtividade = (event) => {
   event.preventDefault()
